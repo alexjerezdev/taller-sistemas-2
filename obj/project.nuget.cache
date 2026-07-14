@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "WJIBSD1nwUY=",
+  "success": true,
+  "projectFilePath": "C:\\Programacion Web 1\\MiPrimerApp\\MiPrimerApp.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Lenovo\\.nuget\\packages\\microsoft.aspnetcore.app.internal.assets\\10.0.9\\microsoft.aspnetcore.app.internal.assets.10.0.9.nupkg.sha512"
+  ],
+  "logs": []
+}
